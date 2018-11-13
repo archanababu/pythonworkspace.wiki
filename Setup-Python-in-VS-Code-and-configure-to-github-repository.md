@@ -27,6 +27,7 @@ Note : Git: Clone is just one time setup and can be used for multiple push/commi
 8. Before doing any change to your github repository make sure you set the global user.name and global user.email value in your git client. 
 
      $ git config --global user.name "user name"
+
      $ git config --global user.email email address
 
 8. Now create a simple hello world python file in your git repository. And now you will be able to see your changes in source control tab
