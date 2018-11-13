@@ -20,7 +20,7 @@ After successfully setup of python in visual studio, now lets configure it to gi
 
 6. In VS code, open command pallet and enter git: clone and hit enter
 
-7. Paste the repository url from github and hit enter. Now you will get a popup to open your github repository in new window.
+7. Paste the repository url from github and hit enter. Now you will get a popup to open your github repository in new window. Click open repository button.
 
 Note : Git: Clone is just one time setup and can be used for multiple push/commit.
 
@@ -30,11 +30,11 @@ Note : Git: Clone is just one time setup and can be used for multiple push/commi
 
      $ git config --global user.email email address
 
-8. Now create a simple hello world python file in your git repository. And now you will be able to see your changes in source control tab
+8. Create a simple hello world python file in your git repository. And now you will be able to see your changes in source control tab.
 
-9. To commit your changes, just enter any message/short description for the change you made and click cntrl+enter. Now you will get a pop window to automatically stage all your changes and commit, just click "Always" button and continue.
+9. To commit your changes, just enter any message/short description for the change you made and click cntrl+enter. And you will get a pop window to automatically stage all your changes and commit, just click "Always" button and continue.
 
-10. After the commit step, now you have to push your changes to git repository. Open command pallet and type git: push and hit enter.
+10. After the commit step, now you have to push your changes to git repository. So, open command pallet and type git: push and hit enter.
 
 11. For the first time you will be prompted for authenticating. So, enter your GitHub credentials and click ok.
 
